@@ -69,8 +69,8 @@ $flash = get_flash_message();
 </head>
 <body>
 
-<?php if (!$db_status['connected']): ?>
-    <!-- Alerta Informativa XAMPP para el usuario -->
+<?php if (!$db_status['connected'] && (($_SERVER['HTTP_HOST'] ?? '') === 'localhost' || strpos($_SERVER['HTTP_HOST'] ?? '', '127.0.0.1') !== false)): ?>
+    <!-- Alerta Informativa XAMPP para el usuario local -->
     <div style="background: linear-gradient(90deg, #5B2383, #00A89D); color: #FFFFFF; padding: 0.65rem 1.5rem; text-align: center; font-size: 0.88rem; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 0.75rem;">
         <?= haven_icon('shield', '', 18) ?>
         <span>Recuerda activar Apache y MySQL en tu panel de control de <strong>XAMPP</strong>.</span>

@@ -137,6 +137,22 @@ function get_site_config_all() {
             // Silencioso
         }
     }
+
+    // Si la BD no está conectada o está vacía (como en la nube sin MySQL externo),
+    // cargar valores exactos exportados de la base de datos local
+    if (empty($config_cache)) {
+        $json_file = __DIR__ . '/default_data.json';
+        if (file_exists($json_file)) {
+            $data = json_decode(file_get_contents($json_file), true);
+            if (!empty($data['configuracion_sitio'])) {
+                foreach ($data['configuracion_sitio'] as $item) {
+                    if (isset($item['clave']) && isset($item['valor'])) {
+                        $config_cache[$item['clave']] = $item['valor'];
+                    }
+                }
+            }
+        }
+    }
     return $config_cache;
 }
 

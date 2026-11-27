@@ -25,8 +25,12 @@ define('COLOR_CORAL_LIGHT', '#FF634D');
 define('COLOR_YELLOW', '#F6B22B');    // Sol / Amarillo Oportunidad
 define('COLOR_YELLOW_LIGHT', '#FFC84A');
 
-// Detección dinámica de BASE_URL para compatibilidad con XAMPP y servidores locales
-$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || (isset($_SERVER['SERVER_PORT']) && $_SERVER['SERVER_PORT'] == 443)) ? "https://" : "http://";
+// Detección dinámica de BASE_URL para compatibilidad con XAMPP, Render y servidores locales
+$is_https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+    || (isset($_SERVER['SERVER_PORT']) && $_SERVER['SERVER_PORT'] == 443)
+    || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https');
+
+$protocol = $is_https ? "https://" : "http://";
 $host = $_SERVER['HTTP_HOST'] ?? 'localhost';
 $script_name = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? ''));
 

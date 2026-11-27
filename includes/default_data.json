@@ -1,0 +1,315 @@
+{
+    "configuracion_sitio": [
+        {
+            "clave": "comunidades_impactadas",
+            "valor": "4",
+            "descripcion": "Número de comunidades rurales abordadas"
+        },
+        {
+            "clave": "departamento_sede",
+            "valor": "Chocó, Colombia",
+            "descripcion": "Territorio base del proyecto"
+        },
+        {
+            "clave": "donacion_patrocinio_desc",
+            "valor": "Acompañamiento pedagógico anual completo en Campamento Haven, dotación de todos los kits y certificación.",
+            "descripcion": "Donación Patrocinio - Descripción"
+        },
+        {
+            "clave": "donacion_patrocinio_titulo",
+            "valor": "Patrocinio Joven por 1 Año",
+            "descripcion": "Donación Patrocinio - Título"
+        },
+        {
+            "clave": "hero_s1_btn1_text",
+            "valor": "Apadrinar un Estudiante",
+            "descripcion": "Hero Slide 1 - Botón 1 Texto"
+        },
+        {
+            "clave": "hero_s1_btn1_url",
+            "valor": "donaciones.php",
+            "descripcion": "Hero Slide 1 - Botón 1 Enlace"
+        },
+        {
+            "clave": "hero_s1_btn2_text",
+            "valor": "Convocatoria de Voluntarios",
+            "descripcion": "Hero Slide 1 - Botón 2 Texto"
+        },
+        {
+            "clave": "hero_s1_btn2_url",
+            "valor": "voluntariado.php",
+            "descripcion": "Hero Slide 1 - Botón 2 Enlace"
+        },
+        {
+            "clave": "hero_s1_desc",
+            "valor": "Empoderamos a niños, niñas y jóvenes de zonas rurales del Chocó a través de metodologías pedagógicas vivenciales, bilingüismo práctico, liderazgo territorial y acceso a convocatorias educativas transformadoras.",
+            "descripcion": "Hero Slide 1 - Descripción"
+        },
+        {
+            "clave": "hero_s1_pill",
+            "valor": "Organización Social & Territorio",
+            "descripcion": "Hero Slide 1 - Etiqueta superior"
+        },
+        {
+            "clave": "hero_s1_title",
+            "valor": "Educación con arraigo, <span class=\"gradient-text\">oportunidades con dignidad<\/span>.",
+            "descripcion": "Hero Slide 1 - Título principal"
+        },
+        {
+            "clave": "hero_s2_btn1_text",
+            "valor": "Descubrir el Campamento",
+            "descripcion": "Hero Slide 2 - Botón 1 Texto"
+        },
+        {
+            "clave": "hero_s2_btn1_url",
+            "valor": "campamento.php",
+            "descripcion": "Hero Slide 2 - Botón 1 Enlace"
+        },
+        {
+            "clave": "hero_s2_btn2_text",
+            "valor": "Apadrinar Kit Haven",
+            "descripcion": "Hero Slide 2 - Botón 2 Texto"
+        },
+        {
+            "clave": "hero_s2_btn2_url",
+            "valor": "donaciones.php",
+            "descripcion": "Hero Slide 2 - Botón 2 Enlace"
+        },
+        {
+            "clave": "hero_s2_desc",
+            "valor": "Llevamos una experiencia educativa dinámica a las instituciones rurales. Con 10 ejes formativos, inglés funcional, competencias digitales y entrega del Kit Haven de Oportunidades a 30 niños y jóvenes de primaria y bachillerato.",
+            "descripcion": "Hero Slide 2 - Descripción"
+        },
+        {
+            "clave": "hero_s2_pill",
+            "valor": "Programa Piloto Insignia • 12 Meses",
+            "descripcion": "Hero Slide 2 - Etiqueta superior"
+        },
+        {
+            "clave": "hero_s2_title",
+            "valor": "Campamento Haven: <span class=\"gradient-text\">Educación Móvil en Comunidad<\/span>.",
+            "descripcion": "Hero Slide 2 - Título principal"
+        },
+        {
+            "clave": "hero_s3_btn1_text",
+            "valor": "Postularme como Voluntario",
+            "descripcion": "Hero Slide 3 - Botón 1 Texto"
+        },
+        {
+            "clave": "hero_s3_btn1_url",
+            "valor": "voluntariado.php",
+            "descripcion": "Hero Slide 3 - Botón 1 Enlace"
+        },
+        {
+            "clave": "hero_s3_btn2_text",
+            "valor": "Donar a la Causa",
+            "descripcion": "Hero Slide 3 - Botón 2 Texto"
+        },
+        {
+            "clave": "hero_s3_btn2_url",
+            "valor": "donaciones.php",
+            "descripcion": "Hero Slide 3 - Botón 2 Enlace"
+        },
+        {
+            "clave": "hero_s3_desc",
+            "valor": "Buscamos voluntarios y profesionales apasionados por la educación comunitaria. Garantizamos certificación oficial con código QR, alimentación cubierta en comisiones de campo y dotación institucional completa.",
+            "descripcion": "Hero Slide 3 - Descripción"
+        },
+        {
+            "clave": "hero_s3_pill",
+            "valor": "Red Territorial & Solidaridad",
+            "descripcion": "Hero Slide 3 - Etiqueta superior"
+        },
+        {
+            "clave": "hero_s3_title",
+            "valor": "Únete a la Red de <span class=\"gradient-text\">Mentores Rurales Haven<\/span>.",
+            "descripcion": "Hero Slide 3 - Título principal"
+        },
+        {
+            "clave": "horas_pedagogicas_impartidas",
+            "valor": "320",
+            "descripcion": "Horas totales de acompañamiento"
+        },
+        {
+            "clave": "kit_completo_desc",
+            "valor": "Dotación escolar completa: morral institucional, libreta, termo reutilizable, útiles escolares y camiseta oficial para todo el ciclo.",
+            "descripcion": "Kit Completo - Descripción"
+        },
+        {
+            "clave": "kit_completo_precio",
+            "valor": "150000",
+            "descripcion": "Kit Completo - Precio COP"
+        },
+        {
+            "clave": "kit_completo_titulo",
+            "valor": "Kit Haven Completo + Morral",
+            "descripcion": "Kit Completo - Nombre"
+        },
+        {
+            "clave": "kit_libreta_desc",
+            "valor": "Bitácora y cuaderno de apuntes donde cada participante registra sus avances de inglés, oratoria y proyecto de vida.",
+            "descripcion": "Kit Libreta - Descripción"
+        },
+        {
+            "clave": "kit_libreta_foto",
+            "valor": "kit_libreta_foto_1791783421.png",
+            "descripcion": "Foto actualizada de kit"
+        },
+        {
+            "clave": "kit_libreta_precio",
+            "valor": "35000",
+            "descripcion": "Kit Libreta - Precio COP"
+        },
+        {
+            "clave": "kit_libreta_titulo",
+            "valor": "Libreta de Sueños & Retos",
+            "descripcion": "Kit Libreta - Nombre"
+        },
+        {
+            "clave": "kit_morral_desc",
+            "valor": "Mochila resistente con compartimentos reforzados, detalles en la paleta institucional y capacidad para cuadernos, termo y materiales escolares.",
+            "descripcion": "Kit Morral - Descripción"
+        },
+        {
+            "clave": "kit_morral_precio",
+            "valor": "75000",
+            "descripcion": "Kit Morral - Precio COP"
+        },
+        {
+            "clave": "kit_morral_titulo",
+            "valor": "Morral Escolar Haven",
+            "descripcion": "Kit Morral - Nombre"
+        },
+        {
+            "clave": "kit_termo_desc",
+            "valor": "Botellas ergonómicas con los colores oficiales de Haven para hidratación diaria en jornadas rurales sin generar plásticos de un solo uso.",
+            "descripcion": "Kit Termo - Descripción"
+        },
+        {
+            "clave": "kit_termo_precio",
+            "valor": "45000",
+            "descripcion": "Kit Termo - Precio COP"
+        },
+        {
+            "clave": "kit_termo_titulo",
+            "valor": "Termo Reutilizable Haven",
+            "descripcion": "Kit Termo - Nombre"
+        },
+        {
+            "clave": "kits_entregados",
+            "valor": "30",
+            "descripcion": "Kits Haven de Oportunidades entregados"
+        },
+        {
+            "clave": "lema_principal",
+            "valor": "Abrimos caminos donde los sueños buscan una oportunidad.",
+            "descripcion": "Lema institucional"
+        },
+        {
+            "clave": "meta_ninos_atendidos",
+            "valor": "30",
+            "descripcion": "Meta inicial de participantes en Campamento Haven"
+        },
+        {
+            "clave": "programas_subtitle",
+            "valor": "Campamento Haven es el programa piloto inicial de una estrategia integral diseñada para generar impacto sostenible a largo plazo en las comunidades.",
+            "descripcion": "Programas - Subtítulo"
+        },
+        {
+            "clave": "programas_tag",
+            "valor": "Estructura Institucional",
+            "descripcion": "Programas - Tag superior"
+        },
+        {
+            "clave": "programas_title",
+            "valor": "Portafolio de Programas de Asociación Haven",
+            "descripcion": "Programas - Título"
+        },
+        {
+            "clave": "stat_alianzas_label",
+            "valor": "Convenios & Becas Activas",
+            "descripcion": "Barra de Métricas - Alianzas Título"
+        },
+        {
+            "clave": "stat_alianzas_num",
+            "valor": "0",
+            "descripcion": "Barra de Métricas - Alianzas Número"
+        },
+        {
+            "clave": "stat_alianzas_sub",
+            "valor": "Articulación con SENA, UTCH y ONGs",
+            "descripcion": "Barra de Métricas - Alianzas Subtexto"
+        },
+        {
+            "clave": "stat_beneficiarios_label",
+            "valor": "Beneficiarios Alcanzados",
+            "descripcion": "Barra de Métricas - Beneficiarios Título"
+        },
+        {
+            "clave": "stat_beneficiarios_num",
+            "valor": "0",
+            "descripcion": "Barra de Métricas - Beneficiarios Número"
+        },
+        {
+            "clave": "stat_beneficiarios_sub",
+            "valor": "Niñez y jóvenes en zonas rurales",
+            "descripcion": "Barra de Métricas - Beneficiarios Subtexto"
+        },
+        {
+            "clave": "stat_kits_label",
+            "valor": "Kits Escolares Entregados",
+            "descripcion": "Barra de Métricas - Kits Título"
+        },
+        {
+            "clave": "stat_kits_num",
+            "valor": "0",
+            "descripcion": "Barra de Métricas - Kits Número"
+        },
+        {
+            "clave": "stat_kits_sub",
+            "valor": "Dotación completa con termo y libreta",
+            "descripcion": "Barra de Métricas - Kits Subtexto"
+        },
+        {
+            "clave": "stat_voluntarios_label",
+            "valor": "Voluntarios & Donantes",
+            "descripcion": "Barra de Métricas - Voluntarios Título"
+        },
+        {
+            "clave": "stat_voluntarios_num",
+            "valor": "0",
+            "descripcion": "Barra de Métricas - Voluntarios Número"
+        },
+        {
+            "clave": "stat_voluntarios_sub",
+            "valor": "Red solidaria transformando realidades",
+            "descripcion": "Barra de Métricas - Voluntarios Subtexto"
+        },
+        {
+            "clave": "voluntarios_activos",
+            "valor": "18",
+            "descripcion": "Red de mentores y voluntarios activos"
+        },
+        {
+            "clave": "voluntarios_banner_desc",
+            "valor": "Únete a las misiones de campo donde transformamos comunidades rurales vulnerables. Cada mentor cuenta con un respaldo integral, seguro y formal desde el primer día.",
+            "descripcion": "Banner Voluntarios - Descripción"
+        },
+        {
+            "clave": "voluntarios_banner_tag",
+            "valor": "Convocatoria Abierta de Voluntariado LOREN",
+            "descripcion": "Banner Voluntarios - Tag"
+        },
+        {
+            "clave": "voluntarios_banner_title",
+            "valor": "Buscamos mentores comprometidos con el desarrollo rural",
+            "descripcion": "Banner Voluntarios - Título"
+        }
+    ],
+    "voluntarios": [],
+    "oportunidades": [],
+    "usuarios_admin": [],
+    "participantes": [],
+    "donaciones": [],
+    "mensajes_contacto": []
+}
