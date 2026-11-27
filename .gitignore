@@ -1,0 +1,13 @@
+# Git ignore para Asociación Haven
+.env
+.git/
+backups_estables/
+camara de comercio/
+campamento Haven/
+codigos de la pagina web/
+logo branding/
+*.zip
+*.rar
+*.log
+.DS_Store
+Thumbs.db

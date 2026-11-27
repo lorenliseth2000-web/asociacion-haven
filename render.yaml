@@ -1,0 +1,19 @@
+# Render Blueprint Specification
+services:
+  - type: web
+    name: asociacion-haven
+    env: docker
+    plan: free
+    region: oregon
+    autoDeploy: true
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: 3306
+      - key: DB_NAME
+        value: asociacion_haven
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
